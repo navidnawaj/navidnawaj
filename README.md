@@ -10,12 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://navidnawaj.com"><img src="https://img.shields.io/badge/Website-navidnawaj.com-36bcf7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://linkedin.com/in/navid-nawaj"><img src="https://img.shields.io/badge/LinkedIn-navid--nawaj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:contact@navidnawaj.com"><img src="https://img.shields.io/badge/Email-contact%40navidnawaj.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=navidnawaj&label=Profile%20views&color=1f6feb&style=flat-square" alt="Profile views" />
 </p>
 
