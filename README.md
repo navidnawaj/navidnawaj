@@ -85,41 +85,6 @@ I enjoy building fast, polished web experiences and digging into the math and ha
 
 ---
 
-## &#x1F680; Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**Portfolio**](https://navidnawaj.com) | Personal site with a WebGPU glass-shader hero, Sanity CMS, command palette and a blog | Next.js, React, TypeScript, Tailwind |
-| [**Crowd Density Hybrid Model**](https://github.com/navidnawaj/Crowd-Desnsity-Hybrid-Model) | Deep learning research on crowd counting and density map estimation | Python, PyTorch |
-| [**CPU vs GPU Image Processing**](https://github.com/navidnawaj/CPU-vs-GPU-Image-Processing-using-CUDA) | Benchmarking image-processing kernels on the CPU against CUDA on the GPU | CUDA, C++ |
-| [**High-Performance Image Server**](https://github.com/navidnawaj/High-Performance-Image-Processing-Server) | Client/server app for fast image processing | Node.js, JavaScript |
-| [**Fixzy**](https://github.com/navidnawaj/Fixzy) | On-demand home service platform | Laravel, PHP, MySQL |
-| [**3D Solar System**](https://github.com/navidnawaj/3D_Solar_System) | Interactive 3D solar system with a Voyager mission view | Python, OpenGL |
-
----
-
-## &#x1F4CA; GitHub Stats
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/navidnawaj/navidnawaj/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/navidnawaj/navidnawaj/main/profile-summary-card-output/tokyonight/3-stats.svg" height="170" alt="Stats" />
-  <img src="https://raw.githubusercontent.com/navidnawaj/navidnawaj/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="170" alt="Most commit language" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/navidnawaj/navidnawaj/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="170" alt="Repos per language" />
-  <img src="https://raw.githubusercontent.com/navidnawaj/navidnawaj/main/profile-summary-card-output/tokyonight/4-productive-time.svg" height="170" alt="Productive time" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=navidnawaj&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
----
-
 ## &#x1F40D; Contribution Snake
 
 <p align="center">
