@@ -83,17 +83,6 @@ I enjoy building fast, polished web experiences and digging into the math and ha
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
----
-
-## &#x1F40D; Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/navidnawaj/navidnawaj/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/navidnawaj/navidnawaj/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/navidnawaj/navidnawaj/output/github-snake-dark.svg" />
-  </picture>
-</p>
 
 <!-- Footer -->
 <p align="center">
