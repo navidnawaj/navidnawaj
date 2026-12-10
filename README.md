@@ -13,7 +13,6 @@
   <a href="https://navidnawaj.com"><img src="https://img.shields.io/badge/Website-navidnawaj.com-36bcf7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://linkedin.com/in/navid-nawaj"><img src="https://img.shields.io/badge/LinkedIn-navid--nawaj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:contact@navidnawaj.com"><img src="https://img.shields.io/badge/Email-contact%40navidnawaj.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.facebook.com/navid.nawaj"><img src="https://img.shields.io/badge/Facebook-navid.nawaj-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
 <p align="center">
