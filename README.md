@@ -1,7 +1,6 @@
 ### Hi, I'm Navid.
 
-I'm a full-stack web developer based in Dhaka, Bangladesh. Over the past 6+ years, I've built and shipped 250+ web applications and e-commerce storefronts for clients worldwide—
-working independently as a [Top Rated developer on Upwork](https://www.upwork.com/freelancers/~0127ee350b6b2a074e) and remotely with international e-commerce teams.
+I'm a full-stack web developer based in Dhaka, Bangladesh. Over the past 6+ years, I've built and shipped 250+ web applications and e-commerce storefronts for clients worldwide—working independently as a [Top Rated developer on Upwork](https://www.upwork.com/freelancers/~0127ee350b6b2a074e) and remotely with international e-commerce teams.
 
 Most of my day-to-day work is in **Next.js, React, TypeScript, Node.js, and Laravel**, alongside custom **Shopify** (Liquid, OS 2.0, Storefront & GraphQL APIs) and **WordPress** builds. Outside of client work, I completed my CS degree at BRAC University with research focused on lightweight computer vision models for crowd counting.
 
