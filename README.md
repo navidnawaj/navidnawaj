@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:36bcf7&height=180&section=header&text=Navid%20Nawaj&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20%26%20E-Commerce%20Developer&descAlignY=58&descSize=18" alt="Navid Nawaj" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:36bcf7&height=180&section=header&text=Navid%20Nawaj&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%80%A2%20E-Commerce%20Specialist&descAlignY=58&descSize=18" alt="Navid Nawaj" />
   <br />
   <a href="https://navidnawaj.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=620&height=36&lines=6%2B+Years+Experience+%7C+250%2B+Shipped+Projects;Next.js+%7C+React+%7C+TypeScript+%7C+Node.js;Laravel+%7C+Custom+Shopify+%7C+WordPress;Python+%7C+PyTorch+%7C+Applied+AI+%26+ML;Building+Fast%2C+Scalable+Web+Platforms" alt="Typing SVG" /></a>
   <br />
