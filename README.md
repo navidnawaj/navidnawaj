@@ -17,6 +17,7 @@ Most of my day-to-day work is in **Next.js, React, TypeScript, Node.js, and Lara
 
 - **Portfolio:** [navidnawaj.com](https://navidnawaj.com)
 - **Contact:** [contact@navidnawaj.com](mailto:contact@navidnawaj.com) · [LinkedIn](https://www.linkedin.com/in/navidnawaj/)
+
 ---
 
 ## &#x1F6E0;&#xFE0F; Tech Stack
