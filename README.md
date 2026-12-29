@@ -2,7 +2,7 @@
 [![Profile views](https://komarev.com/ghpvc/?username=navidnawaj&label=Profile%20views&color=10b981&style=for-the-badge)](https://www.navidnawaj.com)
 
 <a href="https://www.navidnawaj.com">
-  <img src="./assets/banner.gif" alt="Navid Nawaj — Full-Stack Engineer, Shopify Plus & AI/ML" width="100%" />
+  <img src="./assets/banner-v2.gif" alt="Navid Nawaj — Full-Stack Engineer, Shopify Plus & AI/ML" width="100%" />
 </a>
 
 <img src="./assets/divider.gif" width="100%" />
