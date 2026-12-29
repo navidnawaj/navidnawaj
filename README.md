@@ -63,9 +63,3 @@ Most of my day-to-day work is in **Next.js, React, TypeScript, Node.js, and Lara
   <img src="./assets/pills/bun.svg" alt="Bun" height="34" />
   <img src="./assets/pills/vscode.svg" alt="VS Code" height="34" />
 </p>
-
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36bcf7,50:1f6feb,100:0d1117&height=110&section=footer" alt="footer" />
-</p>
