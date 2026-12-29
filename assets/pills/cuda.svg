@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="36" viewBox="0 0 84 36" fill="none">
+  <defs>
+    <!-- Smoked obsidian liquid-glass body gradient -->
+    <linearGradient id="lg_cuda_bg" x1="0" y1="0" x2="0" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272a" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#141417" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0.90"/>
+    </linearGradient>
+
+    <!-- Specular liquid-glass top dome reflection -->
+    <linearGradient id="lg_cuda_gloss" x1="0" y1="1" x2="0" y2="17" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.00"/>
+    </linearGradient>
+
+    <!-- Liquid-glass refractive rim border (bright top, subtle sides, soft bottom bounce) -->
+    <linearGradient id="lg_cuda_rim" x1="0" y1="0" x2="0" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="28%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="78%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <!-- Subtle internal brand caustic glow behind icon -->
+    <radialGradient id="lg_cuda_caustic" cx="20" cy="18" r="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#76B900" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#76B900" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#76B900" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="lg_cuda_clip">
+      <rect x="0.75" y="0.75" width="82.5" height="34.5" rx="17.25"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#lg_cuda_clip)">
+    <!-- Base frosted obsidian fill -->
+    <rect x="0.75" y="0.75" width="82.5" height="34.5" rx="17.25" fill="url(#lg_cuda_bg)"/>
+    <!-- Subtle brand ambient glow on left -->
+    <rect x="0.75" y="0.75" width="82.5" height="34.5" rx="17.25" fill="url(#lg_cuda_caustic)"/>
+    <!-- Upper liquid-glass specular sheen -->
+    <rect x="2" y="1.5" width="80" height="15" rx="14" fill="url(#lg_cuda_gloss)"/>
+    <!-- Crisp top hairline catchlight -->
+    <line x1="16" y1="1.3" x2="68" y2="1.3" stroke="#ffffff" stroke-opacity="0.38" stroke-width="0.75" stroke-linecap="round"/>
+  </g>
+
+  <!-- Outer glass rim -->
+  <rect x="0.75" y="0.75" width="82.5" height="34.5" rx="17.25" stroke="url(#lg_cuda_rim)" stroke-width="1.1"/>
+
+  <!-- Brand vector icon -->
+  <g transform="translate(13, 10) scale(0.6667)">
+    <path d="M8.948 8.798v-1.43a6.7 6.7 0 0 1 .424-.018c3.922-.124 6.493 3.374 6.493 3.374s-2.774 3.851-5.75 3.851c-.398 0-.787-.062-1.158-.185v-4.346c1.528.185 1.837.857 2.747 2.385l2.04-1.714s-1.492-1.952-4-1.952a6.016 6.016 0 0 0-.796.035m0-4.735v2.138l.424-.027c5.45-.185 9.01 4.47 9.01 4.47s-4.08 4.964-8.33 4.964c-.37 0-.733-.035-1.095-.097v1.325c.3.035.61.062.91.062 3.957 0 6.82-2.023 9.593-4.408.459.371 2.34 1.263 2.73 1.652-2.633 2.208-8.772 3.984-12.253 3.984-.335 0-.653-.018-.971-.053v1.864H24V4.063zm0 10.326v1.131c-3.657-.654-4.673-4.46-4.673-4.46s1.758-1.944 4.673-2.262v1.237H8.94c-1.528-.186-2.73 1.245-2.73 1.245s.68 2.412 2.739 3.11M2.456 10.9s2.164-3.197 6.5-3.533V6.201C4.153 6.59 0 10.653 0 10.653s2.35 6.802 8.948 7.42v-1.237c-4.84-.6-6.492-5.936-6.492-5.936z" fill="#76B900"/>
+  </g>
+
+  <!-- Label -->
+  <text x="36" y="22.5" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="-0.15">CUDA</text>
+</svg>

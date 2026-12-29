@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="85" height="36" viewBox="0 0 85 36" fill="none">
+  <defs>
+    <!-- Smoked obsidian liquid-glass body gradient -->
+    <linearGradient id="lg_scipy_bg" x1="0" y1="0" x2="0" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272a" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#141417" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0.90"/>
+    </linearGradient>
+
+    <!-- Specular liquid-glass top dome reflection -->
+    <linearGradient id="lg_scipy_gloss" x1="0" y1="1" x2="0" y2="17" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.00"/>
+    </linearGradient>
+
+    <!-- Liquid-glass refractive rim border (bright top, subtle sides, soft bottom bounce) -->
+    <linearGradient id="lg_scipy_rim" x1="0" y1="0" x2="0" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="28%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="78%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <!-- Subtle internal brand caustic glow behind icon -->
+    <radialGradient id="lg_scipy_caustic" cx="20" cy="18" r="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8CAAE6" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#8CAAE6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#8CAAE6" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="lg_scipy_clip">
+      <rect x="0.75" y="0.75" width="83.5" height="34.5" rx="17.25"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#lg_scipy_clip)">
+    <!-- Base frosted obsidian fill -->
+    <rect x="0.75" y="0.75" width="83.5" height="34.5" rx="17.25" fill="url(#lg_scipy_bg)"/>
+    <!-- Subtle brand ambient glow on left -->
+    <rect x="0.75" y="0.75" width="83.5" height="34.5" rx="17.25" fill="url(#lg_scipy_caustic)"/>
+    <!-- Upper liquid-glass specular sheen -->
+    <rect x="2" y="1.5" width="81" height="15" rx="14" fill="url(#lg_scipy_gloss)"/>
+    <!-- Crisp top hairline catchlight -->
+    <line x1="16" y1="1.3" x2="69" y2="1.3" stroke="#ffffff" stroke-opacity="0.38" stroke-width="0.75" stroke-linecap="round"/>
+  </g>
+
+  <!-- Outer glass rim -->
+  <rect x="0.75" y="0.75" width="83.5" height="34.5" rx="17.25" stroke="url(#lg_scipy_rim)" stroke-width="1.1"/>
+
+  <!-- Brand vector icon -->
+  <g transform="translate(13, 10) scale(0.6667)">
+    <path d="M15.697 13.496c-.784-1.072-1.982-1.519-3.694-1.88l-1.592-.375-1.201-.515c-.631-.446-1.17-1.634-1.017-2.681a3 3 0 0 1 3.386-2.526 2.962 2.962 0 0 1 1.962 1.155L15.35 9.05c1.033 1.33 2.195 1.727 3.459 1.098l.637-.27a.22.22 0 0 1 .278.087l.127.19a.311.311 0 0 0 .156.131.326.326 0 0 0 .33-.058l1.467-1.384c.257-.22.182-.422.182-.422l-.354-.806s-.097-.193-.431-.149l-1.968.181a.327.327 0 0 0-.27.411l.071.227c.014.047.014.1-.005.148a.219.219 0 0 1-.124.125l-.556.235c-.582.341-1.244.123-1.686-.417l-.505-.67-1.438-1.91a4.421 4.421 0 0 0-2.929-1.72C9.355 3.733 7.095 5.42 6.741 7.84c-.179 1.22.187 2.375.855 3.302.485.674 1.373 1.06 1.854 1.18l1.262.36 1.208.277c.166.04.634.155.91.255.256.092.845.31 1.324.701.572.582.875 1.413.746 2.284a2.744 2.744 0 0 1-4.897 1.255l-1.726-2.292a2.294 2.294 0 0 0-1.514-.89 2.31 2.31 0 0 0-1.708.439l-3.632 2.71A11.002 11.002 0 0 1 0 12C0 5.798 5.133.768 11.465.768c4.715 0 8.761 2.788 10.523 6.77l.581-.27.393-1.072.411.144-.353.96.98.337-.148.402-1.095-.382-.603.277c.5 1.262.778 2.632.778 4.066 0 6.203-5.135 11.232-11.467 11.232a11.526 11.526 0 0 1-9.26-4.61l3.721-2.788a.855.855 0 0 1 1.163.19l1.826 2.455a4.186 4.186 0 0 0 2.673 1.502c2.302.322 4.439-1.273 4.773-3.563a4.14 4.14 0 0 0-.664-2.922" fill="#8CAAE6"/>
+  </g>
+
+  <!-- Label -->
+  <text x="36" y="22.5" fill="#f4f4f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="-0.15">SciPy</text>
+</svg>
